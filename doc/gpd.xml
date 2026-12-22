@@ -42,12 +42,12 @@ In the simplest examples all the <M>r_i</M> will be identity elements,
 but other rays are useful when forming subgroupoids 
 (see <Ref Func="SubgroupoidWithRays"/>).
 <P/>
-A groupoid is <E>homogeneous</E> if it has two of more isomorphic pieces, 
+A groupoid is <E>homogeneous</E> if it has two or more isomorphic pieces, 
 with identical groups. 
 The special case of <E>homogeneous, discrete</E> groupoids, 
 where each piece has a single object, is given its own representation. 
 These are used in the <Package>XMod</Package> package 
-as the source of a crossed modules of groupoids. 
+as the source of crossed modules of groupoids. 
 <P/> 
 For the definitions of the standard properties of groupoids
 we refer to R. Brown's book ``Topology'' <Cite Key="BrTop" />, 
@@ -525,7 +525,7 @@ Thus every star and every costar is a union of homsets.
 The identity arrow at an object is a left identity for the star 
 and a right identity for the costar at that object.
 <P/>
-In order not to create unneccessarily long lists, 
+In order not to create unnecessarily long lists, 
 these operations return objects of type <C>IsHomsetCosetsRep</C> 
 for which an <C>Iterator</C> is provided. 
 (An <C>Enumerator</C> is not yet implemented.)
@@ -638,7 +638,7 @@ on a subset <C>obs</C> of its objects
 contains all the arrows of <C>gpd</C> with tail and head in <C>obs</C>.
 <P/>
 The <C>SubgroupoidBySubgroup</C> of a connected groupoid <C>gpd</C> 
-determinded by a subgroup <C>sgp</C> of the root group is the wide subgroupoid 
+determined by a subgroup <C>sgp</C> of the root group is the wide subgroupoid 
 with root group <C>sgp</C> and containing the rays of <C>gpd</C>. 
 <P/>
 </Description>
@@ -790,7 +790,7 @@ gap> SetName( pJU2[1], "JU2a" );  SetName( pJU2[2], "JU2b" );
          Arg="gpd, sgpd" />
 <Description>
 When <M>G</M> is a groupoid with a number of pieces and <M>H</M> 
-is a subgroupid of <M>G</M>, it is useful to know for each piece of <M>H</M>
+is a subgroupoid of <M>G</M>, it is useful to know for each piece of <M>H</M>
 the piece of <M>G</M> of which it is a subgroupoid.
 The inclusion mapping of <M>H</M> in <M>G</M> will be described in
 subsection <Ref Oper="InclusionMappingGroupoids"/>. 

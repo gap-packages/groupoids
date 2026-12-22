@@ -6,7 +6,7 @@
 The aim of this package is to provide operations for finite groupoids. 
 A <E>groupoid</E> is constructed from a group and a set of objects. 
 In order to provide a sequence of categories, with increasing structure, 
-mimicing those for groups, we introduce in this chapter the notions of 
+mimicking those for groups, we introduce in this chapter the notions of 
 <E>magma with objects</E>; <E>semigroup with objects</E>
 and <E>monoid with objects</E>. 
 The next chapter introduces morphisms of these structures. 
@@ -147,7 +147,7 @@ Arrows in a magma with objects lie in the category
 <C>IsMultiplicativeElementWithObjects</C></Index> 
 <C>IsMultiplicativeElementWithObjects</C>. 
 An attempt to multiply two arrows which do not compose 
-resuts in <C>fail</C> being returned. 
+results in <C>fail</C> being returned. 
 Each arrow <M>arr = (a : u \to v)</M> has four components. 
 The underlying <E>magma</E>  <M>M</M> may be accessed by 
 <C>MWOofArrow(arr)</C>.  

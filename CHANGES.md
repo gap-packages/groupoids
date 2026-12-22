@@ -236,7 +236,7 @@
  * (11/06/15) removed GroupoidHomomorphismByGroupHom and increased the 
               number of options recognised by GroupoidHomomorphism 
  * (10/06/15) fixed errors in NormalFormGGRWS for fpa- and hnn-groups 
- * (10/06/15) added methods for ReplaceOnePieceInUnion, and a new excample 
+ * (10/06/15) added methods for ReplaceOnePieceInUnion, and a new example 
  * (10/06/15) made various improvements to the manual 
  * (10/06/15) renamed RootObjectHomomorphism as RootGroupHomomorphism 
 
@@ -433,7 +433,7 @@
                groupoid, which may in turn have a larger parent. 
                Added operation ReplaceOnePieceInUnion. 
  * (20/09/10) Implemented ConjugateGroupoid and removed ConjugateSubgroupoid. 
-               MultiplicativeElementWithObjectsNC how has first parameter 
+               MultiplicativeElementWithObjectsNC now has first parameter 
                'isgpdelt', which is true for groupoid elements and, 
                when true, elements have GroupoidElementsFamily. 
                This allows special methods for elements of groupoids. 
@@ -612,4 +612,4 @@
  * 05/04/06  version 1.003 now has documentation in GAPDoc format,
              some names changed to avoid conflict with other packages.
  * 05/04/06  package extensively rewritten and renamed 'Gpd':
-             version 1.01 submited as a deposited package
+             version 1.01 submitted as a deposited package

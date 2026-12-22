@@ -122,7 +122,7 @@ gap> FamilyObj( e1 );
 <Section Label="sec-tec-mwohom">
 <Heading>Many object homomorphisms</Heading>
 
-Homomorphisms of structures with many objects have a similar heirarchy. 
+Homomorphisms of structures with many objects have a similar hierarchy. 
 A few examples: 
 <List>
 <Item>
