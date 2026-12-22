@@ -50,7 +50,7 @@ ArchiveFormats  := ".tar.gz",
 
 AbstractHTML :=
 "The groupoids package provides a collection of functions for computing \
-with finite groupoids, graph of groups, and graphs of groupoids. \
+with finite groupoids, graphs of groups, and graphs of groupoids. \
 These are based on the more basic structures of magmas with objects \
 and their mappings. \
 It provides functions for normal forms of elements in Free Products with \

@@ -5,7 +5,7 @@
 
 In this chapter we consider automorphisms of single piece groupoids; 
 then homogeneous discrete groupoids; and finally homogeneous groupoids. 
-We also consider matrix representations and groupooid actions.
+We also consider matrix representations and groupoid actions.
 
 <Section Label="sec-autos-single">
 <Heading>Automorphisms of single piece groupoids</Heading>
@@ -303,7 +303,7 @@ If <M>H</M> is the union of <M>k</M> groupoids, all isomorphic to <M>G</M>,
 then <M>\Aut(H)</M> is isomorphic to <M>S_k \ltimes \Aut(G)</M>. 
 <P/>
 The function <C>NiceObjectAutoGroupGroupoid</C> takes a groupoid 
-and a subgroup of its automorphism group and retuns a 
+and a subgroup of its automorphism group and returns a 
 <E>nice monomorphism</E> from this automorphism group to a pc-group, 
 if one is available.  
 The current implementation is experimental. 
@@ -352,7 +352,7 @@ It is <E>not</E> the case that the map
 <M>G \to \mathrm{Inn}(G), a \mapsto \wedge a</M> 
 preserves multiplication. 
 Indeed, when <M>a=(o,g,p), b=(p,h,r) \in G</M> with objects <M>p,q,r</M> 
-all distict, then 
+all distinct, then 
 <Display>
 \wedge(ab) ~=~ (\wedge a)(\wedge b)(\wedge a) 
            ~=~ (\wedge b)(\wedge a)(\wedge b).  
@@ -403,7 +403,7 @@ The two types of generating automorphism are
 of group automorphisms, one for each object group, 
 and <C>GroupoidAutomorphismByObjectPerm</C>, which permutes the objects. 
 So, if the object groups <M>g</M> have automorphism group <M>\Aut(g)</M>
-and there are <M>n</M> objects, the autmorphism group of the groupoid
+and there are <M>n</M> objects, the automorphism group of the groupoid
 has size <M>n!|\Aut(g)|^n</M>.
 <P/> 
 </Description>
@@ -709,7 +709,7 @@ gap> amap2( e4 ) = inn2;
 true
 ]]></Example>
 
-Thirly with an action on a homogeneous, discrete subgroupoid.
+Thirdly with an action on a homogeneous, discrete subgroupoid.
 <Example><![CDATA[
 gap> act3 := GroupoidActionByConjugation( Ha4, Ma4 );
 <general mapping: Ha4 -> Aut(Ma4) >

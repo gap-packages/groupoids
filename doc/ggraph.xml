@@ -363,7 +363,7 @@ Despite the name, graphs of groups constructed in this way
 <E>do not</E> belong to the category <C>IsRewritingSystem</C>. 
 This anomaly may be dealt with when time permits.
 <P/>
-The example below shows a computation in the the free product 
+The example below shows a computation in the free product 
 of the symmetric <C>s3</C> and the alternating <C>a4</C>, 
 amalgamated over a cyclic subgroup <C>c3</C>.
 <P/>

@@ -38,7 +38,7 @@ groupoids, in which case <C>HomomorphismByUnion</C> is called,
 (see <Ref Sect="sec-genhoms"/>).
 </Item>
 <Item> 
-Fourthly, there are is an additional operation for the case where the source 
+Fourthly, there is an additional operation for the case where the source 
 is homogeneous and discrete, <C>GroupoidHomomorphismFromHomogeneousDiscrete</C>, 
 (see <Ref Sect="subsec-hom-from-disc"/>).
 </Item> 
@@ -339,7 +339,7 @@ to the subgroupoid <C>sgpd</C> of its source.
 From March 2026 the range is set to be the range of <C>mor</C>,
 so as to agree with the &GAP; PR number 6230.
 The restriction is assigned the attribute <C>ParentMappingGroupoids</C> 
-with value <C>mor</C> (or that of <C>mor</C> is one exists). 
+with value <C>mor</C> (or that of <C>mor</C> if one exists). 
 For another example see section <Ref Sect="sec-mxreps"/>.
 <P/>
 </Description>
